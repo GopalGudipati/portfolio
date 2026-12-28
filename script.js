@@ -574,7 +574,7 @@
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (repos) {
         if (timer) clearTimeout(timer);
-        var fresh = repos.filter(function (repo) { return repo.name !== "GOPAL715" && repo.name !== "demo" && !repo.fork; }).slice(0, 4);
+        var fresh = repos.filter(function (repo) { return repo.name !== "GopalGudipati" && repo.name !== "demo" && !repo.fork; }).slice(0, 4);
         if (!fresh.length) return;
         activityList.textContent = "";
         fresh.forEach(function (repo) {
