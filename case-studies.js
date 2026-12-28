@@ -12,7 +12,7 @@
       stack: ["Java", "Spring Boot", "Spring Security · JWT", "React 19", "TypeScript", "PostgreSQL", "Flyway", "WebSockets", "Tailwind CSS", "Vite"],
       links: [
         { label: "Live Demo", href: "https://cyber-heist-nine.vercel.app" },
-        { label: "Code on GitHub", href: "https://github.com/GOPAL715/Cyber-Heist" },
+        { label: "Code on GitHub", href: "https://github.com/GopalGudipati/Cyber-Heist" },
         { label: "Play the teaser", href: "/#play" }
       ],
       article: { label: "Deep dive: the puzzle engine", href: "writing-puzzle-engine.html" },
@@ -58,7 +58,7 @@
       stack: ["Java 25", "Spring Boot 4", "React 19", "PostgreSQL", "JWT + Spring Security", "TanStack Query", "Tailwind CSS", "Liquibase", "Docker Compose", "JUnit 5 · Mockito"],
       links: [
         { label: "Live Demo", href: "https://stay-nest-delta.vercel.app" },
-        { label: "Code on GitHub", href: "https://github.com/GOPAL715/Stay-Nest" }
+        { label: "Code on GitHub", href: "https://github.com/GopalGudipati/Stay-Nest" }
       ],
       stats: [
         ["4", "User roles, guest to admin"],
@@ -100,7 +100,7 @@
       stack: ["React 18", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL · RLS", "pg_cron Scheduler", "TanStack Query", "PWA", "Vitest · Playwright"],
       links: [
         { label: "Live Demo", href: "https://smart-todo-murex.vercel.app" },
-        { label: "Code on GitHub", href: "https://github.com/GOPAL715/Smart-Todo" }
+        { label: "Code on GitHub", href: "https://github.com/GopalGudipati/Smart-Todo" }
       ],
       article: { label: "Deep dive: the database scheduler", href: "writing-db-scheduler.html" },
       stats: [
@@ -144,7 +144,7 @@
       stack: ["React 18", "TypeScript", "Vite", "Spring Boot 3.3", "Java 21", "PostgreSQL", "Flyway", "JWT Auth", "AI Coach", "Fitbit API", "Docker", "PWA"],
       links: [
         { label: "Live Demo", href: "https://fitness-tracker-sepia-nine.vercel.app" },
-        { label: "Code on GitHub", href: "https://github.com/GOPAL715/Fitness-Tracker" }
+        { label: "Code on GitHub", href: "https://github.com/GopalGudipati/Fitness-Tracker" }
       ],
       stats: [
         ["0", "AI keys in the browser"],

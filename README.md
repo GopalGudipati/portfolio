@@ -22,9 +22,9 @@ Also: live GitHub activity strip under the hero (GitHub API with static fallback
 Featured projects (updated Dec 2026): **Cyber-Heist** (server-authoritative multiplayer puzzle game,
 Spring Boot + React 19 + WebSocket duels, live), **StayNest** (property rental platform, live),
 **Smart Todo** (production React + Supabase task app with pg_cron reminder scheduler, live),
-**AI FitTrack** ([live demo](https://fitness-tracker-sepia-nine.vercel.app), [public code](https://github.com/GOPAL715/Fitness-Tracker)), and the M.Tech ML research project.
+**AI FitTrack** ([live demo](https://fitness-tracker-sepia-nine.vercel.app), [public code](https://github.com/GopalGudipati/Fitness-Tracker)), and the M.Tech ML research project.
 
-Links included: GitHub [@GOPAL715](https://github.com/GOPAL715) and
+Links included: GitHub [@GopalGudipati](https://github.com/GopalGudipati) and
 [LinkedIn](https://www.linkedin.com/in/v-s-s-s-gopal-gudipati/).
 
 ## Run locally
@@ -43,10 +43,10 @@ python -m http.server 8000
 ## Deploy
 
 ### GitHub Pages
-1. Create a repo named `GOPAL715.github.io` (or any name).
+1. Create a repo named `GopalGudipati.github.io` (or any name).
 2. Push `index.html`, `styles.css`, `script.js`, and `favicon.svg`.
 3. Repo → Settings → Pages → Source: **Deploy from a branch** → `main` / root → Save.
-4. Site goes live at `https://gopal715.github.io/`.
+4. Site goes live at `https://gopalgudipati.github.io/`.
 
 ### Vercel
 ```bash
