@@ -312,28 +312,6 @@
   /* ---------- Reduced motion helper: checks the visitor's motion preference - JavaScript (matchMedia) ---------- */
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-  /* ---------- Hero role typewriter: cycles job titles letter by letter - JavaScript (setTimeout + strings) ---------- */
-  var typer = document.getElementById("roleTyper");
-  if (typer && !reducedMotion.matches) {
-    var phrases = ["Software Developer", "Building ideas into products", "Creating useful experiences"];
-    var phraseIdx = 0;
-    var charIdx = phrases[0].length;
-    var deleting = false;
-    (function tick() {
-      var word = phrases[phraseIdx];
-      typer.textContent = word.slice(0, charIdx);
-      var delay = deleting ? 38 : 72;
-      if (!deleting && charIdx === word.length) { delay = 1700; deleting = true; }
-      else if (deleting && charIdx === 0) {
-        deleting = false;
-        phraseIdx = (phraseIdx + 1) % phrases.length;
-        delay = 320;
-      } else {
-        charIdx += deleting ? -1 : 1;
-      }
-      setTimeout(tick, delay);
-    })();
-  }
 
   /* ---------- Back-to-top button: appears after scrolling and scrolls to top - JavaScript (scroll event + requestAnimationFrame) ---------- */
   var backTop = document.getElementById("backTop");

@@ -107,22 +107,15 @@
   </header>
 
   <main id="main">
-    <!-- ============ HERO: intro, buttons and social links - HTML. The role text is typed by JavaScript. ============ -->
+    <!-- Introduction and featured case study -->
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div class="hero-copy reveal">
           <!-- Eyebrow: small status line with a pulsing dot (dot animated in CSS) - HTML -->
-          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Software Developer Intern @ Leadrat Real Estate CRM</p>
-          <!-- Main heading: one h1 per page - HTML -->
-          <h1>Hi, I&rsquo;m Gopal Gudipati<span class="accent">.</span></h1>
-          <!-- Role line: the visible word is rotated by a JavaScript typewriter, a hidden span keeps it accessible -->
-          <p class="hero-role"><span class="visually-hidden">Software Developer. Building ideas into real-world products.</span><span id="roleTyper" aria-hidden="true">Software Developer</span><span class="caret" aria-hidden="true"></span></p>
-          <!-- Short intro paragraph - HTML -->
-          <p class="hero-lede">
-            I build useful digital products, from the first idea to the details that make them reliable.
-            My work spans full-stack applications, interactive experiences and AI-assisted tools.
-            Currently contributing to an enterprise CRM at Leadrat and building projects of my own.
-          </p>
+          <a class="eyebrow" href="#contact" aria-label="Open to Work — contact me about software developer roles"><span class="status-dot" aria-hidden="true"></span> Open to Work</a>
+          <h1>Gopal <span>Gudipati<span class="accent">.</span></span></h1>
+          <p class="hero-role">Software Developer · Java &amp; Spring Boot</p>
+          <p class="hero-lede">I build secure REST APIs, full-stack web applications, and AI-powered tools using Java, Spring Boot, React, and PostgreSQL. As a Software Developer Intern at Leadrat, I work on both the frontend and backend of an enterprise CRM, improving how real estate teams filter records and manage documents.</p>
           <!-- Call-to-action buttons: styled links (button look comes from CSS) - HTML -->
           <div class="hero-actions">
             <a href="#projects" class="btn btn-accent">View Projects</a>
@@ -143,13 +136,42 @@
               <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M1.5 4h21A1.5 1.5 0 0 1 24 5.5v13A1.5 1.5 0 0 1 22.5 20h-21A1.5 1.5 0 0 1 0 18.5v-13A1.5 1.5 0 0 1 1.5 4Zm11.7 7.41L3.2 6h17.6l-7.6 5.41Zm9.8 6.09v-9.9L12 15.2 1 7.6v9.9a1 1 0 0 0 1 1h20a1 1 0 0 0 1-1Z" transform="translate(0 .93) scale(.96)"/></svg>
               <span>Email</span>
             </a>
-          </div>
-          <!-- Availability pill: status link that scrolls to Contact - HTML anchor (pill shape from CSS) -->
-          <!-- Core technology tags: plain spans styled as chips by CSS - HTML -->
-          <div class="chip-list hero-tech" aria-label="Core technologies">
-            <span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>REST APIs</span><span>Docker</span><span>JWT Security</span>
+            <a href="writing.html">Technical writing</a>
+            <a href="#play">Play the demo</a>
           </div>
         </div>
+        <a class="spotlight" href="case-study.html?project=cyber-heist">
+          <span class="spot-label">Featured case study</span>
+          <svg viewBox="0 0 440 300" aria-hidden="true" fill="none">
+            <defs>
+              <pattern id="lattice" width="60" height="30" patternUnits="userSpaceOnUse">
+                <path d="M0 0L60 30M0 30L60 0" stroke="#84c5b0" opacity=".17"/>
+              </pattern>
+              <linearGradient id="plate"><stop stop-color="#344940"/><stop offset="1" stop-color="#122520"/></linearGradient>
+              <g id="layer" stroke="currentColor" stroke-linejoin="round">
+                <path d="M-130 0L0 65 130 0V15L0 80 -130 15Z" fill="#0c1917"/>
+                <path d="M0 65V80M-130 0L0 -65 130 0 0 65Z" fill="url(#plate)"/>
+                <path d="M-112 0L0 -56 112 0 0 56Z" opacity=".45"/>
+                <path d="M-110 17l20 10m6 3 5 2m6 3 5 2" stroke-width="4"/>
+                <path d="M75 35l40 -20" stroke-width="2"/>
+              </g>
+            </defs>
+            <rect width="440" height="300" fill="url(#lattice)"/>
+            <g transform="translate(220 87)">
+              <use href="#layer" y="112" color="#65bba3"/>
+              <use href="#layer" y="56" color="#5af1c7"/>
+              <use href="#layer" color="#ffb65c"/>
+              <g class="lock" transform="matrix(1 .5 -1 .5 0 0)" stroke="#ffbc69" stroke-width="6">
+                <rect x="-33" y="-33" width="66" height="66" rx="8" fill="#182420"/>
+                <path d="M-16 -4v-7a16 16 0 0 1 32 0v7M-18 -4h36v25h-36zM0 4v10"/>
+              </g>
+              <path d="M-130 0V112M130 0V112M0 80V192" stroke="#9bdaca" stroke-dasharray="3 5"/>
+            </g>
+          </svg>
+          <strong>Cyber-Heist</strong>
+          <span>How the server checks puzzle answers without sending them to the browser.</span>
+          <span class="read-study">Read the case study ↗</span>
+        </a>
       </div>
     </section>
 
@@ -236,7 +258,7 @@
         <!-- Section heading - HTML header -->
         <header class="section-head reveal">
           <p class="section-kicker">02: Projects</p>
-          <h2>Featured work.</h2>
+          <h2>Selected projects</h2>
           <p class="section-sub">A live multiplayer game, full-stack platforms, a production task app, and a machine-learning research project, most with live demos.</p>
         </header>
         <!-- Filter buttons: each button carries a data-project-filter value read by JavaScript - HTML buttons -->
@@ -261,11 +283,11 @@
                 <a href="case-study.html?project=cyber-heist">Case Study ↗</a>
               </span>
             </div>
-            <h3>Cyber-Heist: Server-Authoritative Multiplayer Puzzle Game</h3>
+            <h3>Cyber-Heist · Multiplayer puzzle game</h3>
             <p>
               A cyberpunk browser game on a versioned Spring Boot REST API with a React 19 frontend.
-              Puzzles are generated server-side and <strong>the correct answer is never stored or sent</strong>,
-              it is re-derived from a seed, so DevTools and database dumps leak nothing. Includes JWT auth
+              The server generates each puzzle from a seed and recalculates the answer when a player submits a guess.
+              This keeps solutions out of the browser and the database. The game includes JWT authentication
               with rotating refresh cookies, progression, boss encounters, <strong>WebSocket duels with
               matchmaking</strong> and weekly tournaments.
             </p>
