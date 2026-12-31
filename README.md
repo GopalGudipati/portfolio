@@ -1,72 +1,64 @@
-# Gopal Gudipati: Portfolio
+# Gopal Gudipati · Software Developer
 
-Personal portfolio website for **Gopal Gudipati**, Backend Developer / Software Developer.
+[Visit my portfolio](https://gopal-gudipati-portfolio.vercel.app/) · [Download my résumé](https://gopal-gudipati-portfolio.vercel.app/Gopal-Gudipati-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/v-s-s-s-gopal-gudipati/)
 
-**Live:** https://gopal-gudipati-portfolio.vercel.app/
+I build REST APIs with Java and Spring Boot, and full-stack applications with React and PostgreSQL. At Leadrat, I work on a real estate CRM, tracing issues from the filters people use in the browser to the workflows that process their documents.
 
-- M.Tech Computer Science & Engineering (GITAM University)
-- Software Developer Intern at Leadrat Real Estate CRM (Jun 2026 to Present)
-- Stack: Java · Spring Boot · REST APIs · React 19 · TypeScript · PostgreSQL · Supabase · WebSockets
+**Open to software developer roles.** [Get in touch](https://gopal-gudipati-portfolio.vercel.app/#contact)
 
-## Sections
+## Selected projects
 
-Hero (availability badge, live GitHub strip) · About · Projects (filterable, live-demo links,
-collapsible More projects) · Experience · Skills (filterable, backend-first order) ·
-**Play the Proof** (60-second Cyber-Heist puzzle teaser, client-side) · Education & Certifications ·
-Contact (email / phone / GitHub / LinkedIn / Gmail + mailto-composer hire form)
+| Project | Engineering focus | Explore |
+| --- | --- | --- |
+| Cyber-Heist | The server regenerates puzzle answers from a seed to validate guesses without exposing solutions to players. | [Case study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=cyber-heist) · [Play](https://cyber-heist-nine.vercel.app) |
+| StayNest | Role-based access for guests, hosts and admins across property listings and bookings. | [Case study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=staynest) · [Demo](https://stay-nest-delta.vercel.app) |
+| AI FitTrack | Workout logging, nutrition tracking and AI-assisted food recognition with portion estimates. | [Case study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=fittrack) · [Demo](https://fitness-tracker-sepia-nine.vercel.app) |
+| Smart Todo | Scheduled reminders backed by PostgreSQL and Supabase. | [Case study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=smart-todo) · [Demo](https://smart-todo-murex.vercel.app) |
+| Smart Air Pollution Detector | My M.Tech research compared four machine learning models for predicting air pollution levels. | [Source](https://github.com/GopalGudipati/Smart-Air-Pollution-Detection-using-Machine-Learning) · [Demo](https://smart-air-pollution-detection.onrender.com) |
 
-Also: live GitHub activity strip under the hero (GitHub API with static fallback), PWA (`manifest.webmanifest` + `sw.js` offline shell), `og-image.png` social card,
-`sitemap.xml`/`robots.txt`, Person JSON-LD, and Vercel Analytics-ready
-(`/_vercel/insights/script.js`, enable under the Vercel project's Analytics tab).
+## Technical writing
 
-Featured projects (updated Dec 2026): **Cyber-Heist** (server-authoritative multiplayer puzzle game,
-Spring Boot + React 19 + WebSocket duels, live), **StayNest** (property rental platform, live),
-**Smart Todo** (production React + Supabase task app with pg_cron reminder scheduler, live),
-**AI FitTrack** ([live demo](https://fitness-tracker-sepia-nine.vercel.app), [public code](https://github.com/GopalGudipati/Fitness-Tracker)), and the M.Tech ML research project.
+- [How Cyber-Heist generates and checks puzzles](https://gopal-gudipati-portfolio.vercel.app/writing-puzzle-engine.html)
+- [How Smart Todo schedules reminders in the database](https://gopal-gudipati-portfolio.vercel.app/writing-db-scheduler.html)
 
-Links included: GitHub [@GopalGudipati](https://github.com/GopalGudipati) and
-[LinkedIn](https://www.linkedin.com/in/v-s-s-s-gopal-gudipati/).
+## Run the portfolio locally
 
-## Run locally
+The portfolio uses HTML, CSS and vanilla JavaScript. It requires no build step or API keys. With Git and Python 3 installed, run the following commands.
 
-No build step, plain HTML, CSS, and JavaScript.
-
-```bash
-# Option 1: just open the file
-open index.html        # or double-click it
-
-# Option 2: local server (recommended)
-python -m http.server 8000
-# then visit http://localhost:8000
+```sh
+git clone https://github.com/GopalGudipati/portfolio.git
+cd portfolio
+python -m http.server 8000 --bind 127.0.0.1
 ```
 
-## Deploy
+Open [localhost on port 8000](http://127.0.0.1:8000/). On Windows, use `py -3` in place of `python` if needed.
 
-### GitHub Pages
-1. Create a repo named `GopalGudipati.github.io` (or any name).
-2. Push `index.html`, `styles.css`, `script.js`, and `favicon.svg`.
-3. Repo → Settings → Pages → Source: **Deploy from a branch** → `main` / root → Save.
-4. Site goes live at `https://gopalgudipati.github.io/`.
+Try switching themes, filtering projects and playing the [60-second puzzle demo](https://gopal-gudipati-portfolio.vercel.app/#play). The demo runs in the browser. The full multiplayer game uses a separate backend.
 
-### Vercel
-```bash
+## Maintain the site
+
+| Files | What to update |
+| --- | --- |
+| [index.html](index.html) | Introduction, availability, projects, experience and contact links |
+| [styles.css](styles.css) | Responsive layouts and light and dark themes |
+| [script.js](script.js) | Navigation, filters, puzzle demo, theme preferences and GitHub activity |
+| [case-study-content.js](case-study-content.js) and [case-studies.js](case-studies.js) | Case study content and rendering |
+| [writing.html](writing.html) and `writing-*.html` | Article index and individual articles |
+| [sw.js](sw.js) and [manifest.webmanifest](manifest.webmanifest) | Offline files, cache version and installation metadata |
+
+The GitHub activity strip falls back to a static list when the API is unavailable. The contact form opens a draft in the visitor’s email app. The visitor sends it from there.
+
+## Deploy to Vercel
+
+Deploy from the repository root using Node.js and npm. The [Vercel configuration](vercel.json) serves the root directly. The local `dist/` folder is excluded.
+
+```sh
 npx vercel login
+npx vercel
+```
+
+Review the preview on mobile and desktop in both themes. When changing cached assets, bump `CACHE` in [sw.js](sw.js) before deploying so returning visitors receive the updated files.
+
+```sh
 npx vercel --prod
 ```
-Deploy this directory with the Vercel CLI. The included configuration serves the static files without a build step. Ensure production Deployment Protection is disabled for public access.
-
-### Netlify
-Drag this folder onto [app.netlify.com/drop](https://app.netlify.com/drop), done.
-
-## Editing
-
-All content lives in `index.html`; colours/fonts are in `styles.css`
-(`:root` tokens at the top); interactions (filters, scroll animations,
-mobile menu, copy-email, and the light/dark theme toggle, light palette lives
-under `:root[data-theme="light"]` in `styles.css`) are in `script.js`.
-
-The downloadable résumé (`Gopal-Gudipati-Resume.pdf`) is regenerated from the
-same content as this site, keep the project cards in both in sync when adding
-new work. `dist/` is a gitignored local copy of the deployable files; refresh
-it by copying `index.html`, `styles.css`, `script.js`, `favicon.svg`, and the
-PDF into it.
