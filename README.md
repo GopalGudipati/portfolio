@@ -15,6 +15,7 @@ I build REST APIs with Java and Spring Boot, and full-stack applications with Re
 | AI FitTrack | Workout logging, nutrition tracking and AI-assisted food recognition with portion estimates. | [Case study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=fittrack) · [Demo](https://fitness-tracker-sepia-nine.vercel.app) |
 | Smart Todo | Scheduled reminders backed by PostgreSQL and Supabase. | [Case study](https://gopal-gudipati-portfolio.vercel.app/case-study.html?project=smart-todo) · [Demo](https://smart-todo-murex.vercel.app) |
 | Smart Air Pollution Detector | My M.Tech research compared four machine learning models for predicting air pollution levels. | [Source](https://github.com/GopalGudipati/Smart-Air-Pollution-Detection-using-Machine-Learning) · [Demo](https://smart-air-pollution-detection.onrender.com) |
+| NIFTY Intelligence | Personal market-research app focused on explainable NIFTY 50 analysis; real-data ingestion and live validation are still in progress. | [Repository](https://github.com/GopalGudipati/Nifty-Intelligence) |
 
 ## Technical writing
 
